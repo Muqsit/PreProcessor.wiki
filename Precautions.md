@@ -24,7 +24,7 @@ The string gets resolved to `{{/* () */}} says Hello!`
 + $x = /* $player->getUniqueId() */;
 ```
 `PHP Parse error:  syntax error, unexpected ';'`
-### Method calls returning a value results in syntax error
+### Method calls returning a value results in error
 ```diff
 function getId(Player $player) : UUID{
 -	return $player->getUniqueId();
